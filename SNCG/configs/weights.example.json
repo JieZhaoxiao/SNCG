@@ -1,0 +1,422 @@
+{
+  "cait_s24_224": {
+    "checkpoint_sha256": "431e700e90d1b3823135dfac38c72a816b5251b9255e9804c83537f60eec4b5d",
+    "canonical_state_content_sha256": "22a23199d986d771226049d5ae59dcedba60ff0f58910b987470ea5fc9dd3fcb",
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 224,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "load_strict": true,
+    "weights_id": "cait_s24_224:local-or-ModelScope-canonicalized",
+    "default_cfg": {
+      "architecture": "cait_s24_224",
+      "classifier": "head",
+      "crop_pct": 1.0,
+      "first_conv": "patch_embed.proj",
+      "fixed_input_size": true,
+      "input_size": [
+        3,
+        224,
+        224
+      ],
+      "interpolation": "bicubic",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "num_classes": 1000,
+      "pool_size": null,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "url": "https://dl.fbaipublicfiles.com/deit/S24_224.pth"
+    },
+    "migration_note": "Different serialization; original canonical tensor-content SHA256 verified.",
+    "path": "/path/to/checkpoints/cait_s24_224.pth"
+  },
+  "convnext_tiny": {
+    "checkpoint_sha256": "cfdc45bdd51ae6611f63c2dcf567609ab84c7fcd24474d9ee957cbd96068f54a",
+    "canonical_state_content_sha256": "959a61fc872cedf54d1d90582af3c95ed31d05c536fe627e4efbc85112514d0f",
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 224,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "load_strict": true,
+    "weights_id": "ConvNeXt_Tiny_Weights.IMAGENET1K_V1",
+    "default_cfg": {
+      "source_url": "https://download.pytorch.org/models/convnext_tiny-983f1562.pth"
+    },
+    "migration_note": "Different serialization; original canonical tensor-content SHA256 verified.",
+    "path": "/path/to/checkpoints/convnext_tiny.pth"
+  },
+  "densenet121": {
+    "checkpoint_sha256": "ca22a6c474c1bc8d7f9c6b21ee39543ca62f0dc7e0d3342bce29a95fad5d5425",
+    "canonical_state_content_sha256": "0547b4be507831cd8880bc6fa15f125f0b60de6423266389fb0ab5ecd6176fd7",
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 224,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "load_strict": true,
+    "weights_id": "DenseNet121_Weights.IMAGENET1K_V1",
+    "default_cfg": {
+      "source_url": "https://download.pytorch.org/models/densenet121-a639ec97.pth"
+    },
+    "migration_note": "Different serialization; original canonical tensor-content SHA256 verified.",
+    "path": "/path/to/checkpoints/densenet121.pth"
+  },
+  "inception_v3": {
+    "checkpoint_sha256": "4a6c56de028bc553f12601886f81fab4af26c4db07814602a88a85164e85a730",
+    "canonical_state_content_sha256": "f877bd4d508218cbcbf9347dcaa87b83a394717fd6b01a63f51d936559c923e5",
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "size": 299,
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "construct_kwargs": {
+      "aux_logits": true,
+      "init_weights": false,
+      "transform_input": true
+    },
+    "load_strict": true,
+    "weights_id": "Inception_V3_Weights.IMAGENET1K_V1",
+    "default_cfg": {
+      "source_url": "https://download.pytorch.org/models/inception_v3_google-0cc3c7bd.pth"
+    },
+    "migration_note": "Different serialization; original canonical tensor-content SHA256 verified.",
+    "path": "/path/to/checkpoints/inception_v3.pth"
+  },
+  "mobilenet_v2": {
+    "checkpoint_sha256": "7ebf99e03e254b273379b23edca7ec0da9f48273b23a332b93c1c99d49e86e8f",
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 224,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "path": "/path/to/checkpoints/mobilenet_v2-7ebf99e0.pth"
+  },
+  "pit_b_224": {
+    "checkpoint_sha256": "4cd64144f6745111cd627bfa2b053125984df0344b0ec8b575cab3ba62c60fe0",
+    "canonical_state_content_sha256": "f5dfea7edae0e9430563986df2bfb14f5ccc917c2e65e0630bf9fb349b69c44c",
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 224,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "load_strict": true,
+    "weights_id": "pit_b_224:local-or-ModelScope-canonicalized",
+    "default_cfg": {
+      "architecture": "pit_b_224",
+      "classifier": "head",
+      "crop_pct": 0.9,
+      "first_conv": "patch_embed.conv",
+      "fixed_input_size": true,
+      "input_size": [
+        3,
+        224,
+        224
+      ],
+      "interpolation": "bicubic",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "num_classes": 1000,
+      "pool_size": null,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "url": "https://github.com/rwightman/pytorch-image-models/releases/download/v0.1-pit-weights/pit_b_820.pth"
+    },
+    "migration_note": "Different serialization; original canonical tensor-content SHA256 verified.",
+    "path": "/path/to/checkpoints/pit_b_224.pth"
+  },
+  "resnet50": {
+    "checkpoint_sha256": "3ce1c0adebfa0371435c97516dbb1a0c5ac22ad708b2e30d02b9741c2800a011",
+    "canonical_state_content_sha256": "9368984a6d68a58c2c47ccc5d77b79931f82872c406cfd49e7f38c5847ca96cd",
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 224,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "load_strict": true,
+    "weights_id": "ResNet50_Weights.IMAGENET1K_V2",
+    "default_cfg": {
+      "source_url": "https://download.pytorch.org/models/resnet50-11ad3fa6.pth"
+    },
+    "migration_note": "Different serialization; original canonical tensor-content SHA256 verified.",
+    "path": "/path/to/checkpoints/resnet50.pth"
+  },
+  "swin_tiny_patch4_window7_224": {
+    "checkpoint_sha256": "63db7df60bcc5626b40c321daba3c528695656e81f8831cbdf905f64c7a3f3e3",
+    "canonical_state_content_sha256": "9bc16b24ebdad3aca0574092a564c595942a3bee1ee0d9e855f3481b7928a1ee",
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 224,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "load_strict": true,
+    "weights_id": "swin_tiny_patch4_window7_224:local-or-ModelScope-canonicalized",
+    "default_cfg": {
+      "architecture": "swin_tiny_patch4_window7_224",
+      "classifier": "head",
+      "crop_pct": 0.9,
+      "first_conv": "patch_embed.proj",
+      "fixed_input_size": true,
+      "input_size": [
+        3,
+        224,
+        224
+      ],
+      "interpolation": "bicubic",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "num_classes": 1000,
+      "pool_size": null,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "url": "https://github.com/SwinTransformer/storage/releases/download/v1.0.0/swin_tiny_patch4_window7_224.pth"
+    },
+    "migration_note": "Different serialization; original canonical tensor-content SHA256 verified.",
+    "path": "/path/to/checkpoints/swin_tiny_patch4_window7_224.pth"
+  },
+  "vgg16": {
+    "checkpoint_sha256": "b706924c3290693b78d8fa573e531c6f278735381ca70ee2c8e0c1f522f607cc",
+    "canonical_state_content_sha256": "14c3c3e9baccacf596909a4721bcdd8c4fc78240ceb00e8e2a805b6e9044bdaf",
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 224,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "load_strict": true,
+    "weights_id": "VGG16_Weights.IMAGENET1K_V1",
+    "default_cfg": {
+      "source_url": "https://download.pytorch.org/models/vgg16-397923af.pth"
+    },
+    "migration_note": "Different serialization; original canonical tensor-content SHA256 verified.",
+    "path": "/path/to/checkpoints/vgg16.pth"
+  },
+  "visformer_small": {
+    "checkpoint_sha256": "7d45d6f1e2ab1bbc433d4df928b59bfc010deef1376e08b17e7a15107e43fa66",
+    "canonical_state_content_sha256": "14ac24585eda6c35fd7fd89b5333390d016a38ec7ed89bae86697b20d2801de3",
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 224,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "construct_kwargs": {},
+    "load_strict": true,
+    "weights_id": "visformer_small:local-or-ModelScope-canonicalized",
+    "default_cfg": {
+      "architecture": "visformer_small",
+      "classifier": "head",
+      "crop_pct": 0.9,
+      "first_conv": "stem.0",
+      "fixed_input_size": true,
+      "input_size": [
+        3,
+        224,
+        224
+      ],
+      "interpolation": "bicubic",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "num_classes": 1000,
+      "pool_size": null,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "url": "https://github.com/rwightman/pytorch-image-models/releases/download/v0.1-vt3p-weights/visformer_small-839e1f5b.pth"
+    },
+    "migration_note": "Different serialization; original canonical tensor-content SHA256 verified.",
+    "path": "/path/to/checkpoints/visformer_small.pth"
+  },
+  "vit_base_patch16_224": {
+    "checkpoint_sha256": "ef89f481975ffa4f46e9f8ad21fd6f95ebe579f354be7fa8efab2799760686d5",
+    "canonical_state_content_sha256": "0a1a7b999128ddbe8f38545c9f7c4df110c1eea7e54ec8fe69bc21033e7ea09e",
+    "preprocess": {
+      "antialias": true,
+      "crop": false,
+      "interpolation": "bilinear",
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "size": 224,
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "construct_kwargs": {},
+    "load_strict": true,
+    "weights_id": "vit_base_patch16_224:local-or-ModelScope-canonicalized",
+    "default_cfg": {
+      "architecture": "vit_base_patch16_224",
+      "classifier": "head",
+      "crop_pct": 0.9,
+      "first_conv": "patch_embed.proj",
+      "fixed_input_size": true,
+      "input_size": [
+        3,
+        224,
+        224
+      ],
+      "interpolation": "bicubic",
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "num_classes": 1000,
+      "pool_size": null,
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "url": "https://storage.googleapis.com/vit_models/augreg/B_16-i21k-300ep-lr_0.001-aug_medium1-wd_0.1-do_0.0-sd_0.0--imagenet2012-steps_20k-lr_0.01-res_224.npz"
+    },
+    "migration_note": "Different serialization; original canonical tensor-content SHA256 verified.",
+    "path": "/path/to/checkpoints/vit_base_patch16_224.pth"
+  }
+}
