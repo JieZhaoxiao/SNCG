@@ -1,0 +1,6 @@
+{
+  "K": 10,
+  "lambda_weight": 0.6,
+  "tau": 2.4,
+  "mdcs": false
+}
