@@ -1,0 +1,4960 @@
+{
+  "mifgsm__resnet50__base": {
+    "id": "mifgsm__resnet50__base",
+    "method": "mifgsm",
+    "display": "MI-FGSM",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "base",
+    "module": ".gradient.mifgsm",
+    "class_name": "MIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "mifgsm__resnet50__ncg": {
+    "id": "mifgsm__resnet50__ncg",
+    "method": "mifgsm",
+    "display": "MI-FGSM",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ncg",
+    "module": ".gradient.mifgsm",
+    "class_name": "MIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "lambda": 0.6,
+      "tau": 2.4,
+      "gamma": null
+    },
+    "adaptation": "NCG negative-class term; native method loss retained; specialized losses are adaptations; no MDCS",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "mifgsm__densenet121__base": {
+    "id": "mifgsm__densenet121__base",
+    "method": "mifgsm",
+    "display": "MI-FGSM",
+    "category": "gradient",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "base",
+    "module": ".gradient.mifgsm",
+    "class_name": "MIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "mifgsm__vit_base_patch16_224__base": {
+    "id": "mifgsm__vit_base_patch16_224__base",
+    "method": "mifgsm",
+    "display": "MI-FGSM",
+    "category": "gradient",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "base",
+    "module": ".gradient.mifgsm",
+    "class_name": "MIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "mifgsm__pit_b_224__base": {
+    "id": "mifgsm__pit_b_224__base",
+    "method": "mifgsm",
+    "display": "MI-FGSM",
+    "category": "gradient",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "base",
+    "module": ".gradient.mifgsm",
+    "class_name": "MIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "nifgsm__resnet50__base": {
+    "id": "nifgsm__resnet50__base",
+    "method": "nifgsm",
+    "display": "NI-FGSM",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "base",
+    "module": ".gradient.nifgsm",
+    "class_name": "NIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "nifgsm__densenet121__base": {
+    "id": "nifgsm__densenet121__base",
+    "method": "nifgsm",
+    "display": "NI-FGSM",
+    "category": "gradient",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "base",
+    "module": ".gradient.nifgsm",
+    "class_name": "NIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "nifgsm__vit_base_patch16_224__base": {
+    "id": "nifgsm__vit_base_patch16_224__base",
+    "method": "nifgsm",
+    "display": "NI-FGSM",
+    "category": "gradient",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "base",
+    "module": ".gradient.nifgsm",
+    "class_name": "NIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "nifgsm__pit_b_224__base": {
+    "id": "nifgsm__pit_b_224__base",
+    "method": "nifgsm",
+    "display": "NI-FGSM",
+    "category": "gradient",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "base",
+    "module": ".gradient.nifgsm",
+    "class_name": "NIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "gra__resnet50__base": {
+    "id": "gra__resnet50__base",
+    "method": "gra",
+    "display": "GRA",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "base",
+    "module": ".gradient.gra",
+    "class_name": "GRA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "gra__densenet121__base": {
+    "id": "gra__densenet121__base",
+    "method": "gra",
+    "display": "GRA",
+    "category": "gradient",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "base",
+    "module": ".gradient.gra",
+    "class_name": "GRA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "gra__vit_base_patch16_224__base": {
+    "id": "gra__vit_base_patch16_224__base",
+    "method": "gra",
+    "display": "GRA",
+    "category": "gradient",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "base",
+    "module": ".gradient.gra",
+    "class_name": "GRA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "gra__pit_b_224__base": {
+    "id": "gra__pit_b_224__base",
+    "method": "gra",
+    "display": "GRA",
+    "category": "gradient",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "base",
+    "module": ".gradient.gra",
+    "class_name": "GRA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "pgn__resnet50__base": {
+    "id": "pgn__resnet50__base",
+    "method": "pgn",
+    "display": "PGN",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "base",
+    "module": ".gradient.pgn",
+    "class_name": "PGN",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.0,
+      "gamma": 0.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "pgn__resnet50__ncg": {
+    "id": "pgn__resnet50__ncg",
+    "method": "pgn",
+    "display": "PGN",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ncg",
+    "module": ".gradient.pgn",
+    "class_name": "PGN",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.0,
+      "gamma": 0.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "lambda": 0.6,
+      "tau": 2.4,
+      "gamma": null
+    },
+    "adaptation": "NCG negative-class term; native method loss retained; specialized losses are adaptations; no MDCS",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "pgn__densenet121__base": {
+    "id": "pgn__densenet121__base",
+    "method": "pgn",
+    "display": "PGN",
+    "category": "gradient",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "base",
+    "module": ".gradient.pgn",
+    "class_name": "PGN",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.0,
+      "gamma": 0.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "pgn__vit_base_patch16_224__base": {
+    "id": "pgn__vit_base_patch16_224__base",
+    "method": "pgn",
+    "display": "PGN",
+    "category": "gradient",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "base",
+    "module": ".gradient.pgn",
+    "class_name": "PGN",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.0,
+      "gamma": 0.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "pgn__pit_b_224__base": {
+    "id": "pgn__pit_b_224__base",
+    "method": "pgn",
+    "display": "PGN",
+    "category": "gradient",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "base",
+    "module": ".gradient.pgn",
+    "class_name": "PGN",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.0,
+      "gamma": 0.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "fgsra__resnet50__base": {
+    "id": "fgsra__resnet50__base",
+    "method": "fgsra",
+    "display": "FGSRA",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "base",
+    "module": ".gradient.fgsra",
+    "class_name": "FGSRA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "rho": 0.7,
+      "beta": 2.0,
+      "max_iter": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "fgsra__densenet121__base": {
+    "id": "fgsra__densenet121__base",
+    "method": "fgsra",
+    "display": "FGSRA",
+    "category": "gradient",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "base",
+    "module": ".gradient.fgsra",
+    "class_name": "FGSRA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "rho": 0.7,
+      "beta": 2.0,
+      "max_iter": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "fgsra__vit_base_patch16_224__base": {
+    "id": "fgsra__vit_base_patch16_224__base",
+    "method": "fgsra",
+    "display": "FGSRA",
+    "category": "gradient",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "base",
+    "module": ".gradient.fgsra",
+    "class_name": "FGSRA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "rho": 0.7,
+      "beta": 2.0,
+      "max_iter": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "fgsra__pit_b_224__base": {
+    "id": "fgsra__pit_b_224__base",
+    "method": "fgsra",
+    "display": "FGSRA",
+    "category": "gradient",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "base",
+    "module": ".gradient.fgsra",
+    "class_name": "FGSRA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "rho": 0.7,
+      "beta": 2.0,
+      "max_iter": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "mumodig__resnet50__base": {
+    "id": "mumodig__resnet50__base",
+    "method": "mumodig",
+    "display": "MUMODIG",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "base",
+    "module": ".gradient.mumodig",
+    "class_name": "MUMODIG",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "N_trans": 6,
+      "N_base": 1,
+      "N_intepolate": 1,
+      "region_num": 2,
+      "lamb": 0.65,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "mumodig__resnet50__ncg": {
+    "id": "mumodig__resnet50__ncg",
+    "method": "mumodig",
+    "display": "MUMODIG",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ncg",
+    "module": ".gradient.mumodig",
+    "class_name": "MUMODIG",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "N_trans": 6,
+      "N_base": 1,
+      "N_intepolate": 1,
+      "region_num": 2,
+      "lamb": 0.65,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "lambda": 0.6,
+      "tau": 2.4,
+      "gamma": null
+    },
+    "adaptation": "NCG negative-class term; native method loss retained; specialized losses are adaptations; no MDCS",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "mumodig__densenet121__base": {
+    "id": "mumodig__densenet121__base",
+    "method": "mumodig",
+    "display": "MUMODIG",
+    "category": "gradient",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "base",
+    "module": ".gradient.mumodig",
+    "class_name": "MUMODIG",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "N_trans": 6,
+      "N_base": 1,
+      "N_intepolate": 1,
+      "region_num": 2,
+      "lamb": 0.65,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "mumodig__vit_base_patch16_224__base": {
+    "id": "mumodig__vit_base_patch16_224__base",
+    "method": "mumodig",
+    "display": "MUMODIG",
+    "category": "gradient",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "base",
+    "module": ".gradient.mumodig",
+    "class_name": "MUMODIG",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "N_trans": 6,
+      "N_base": 1,
+      "N_intepolate": 1,
+      "region_num": 2,
+      "lamb": 0.65,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "mumodig__pit_b_224__base": {
+    "id": "mumodig__pit_b_224__base",
+    "method": "mumodig",
+    "display": "MUMODIG",
+    "category": "gradient",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "base",
+    "module": ".gradient.mumodig",
+    "class_name": "MUMODIG",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "N_trans": 6,
+      "N_base": 1,
+      "N_intepolate": 1,
+      "region_num": 2,
+      "lamb": 0.65,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "liboost__resnet50__base": {
+    "id": "liboost__resnet50__base",
+    "method": "liboost",
+    "display": "LI-Boost",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "base",
+    "module": ".gradient.liboost",
+    "class_name": "LIBoost",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "N": 30,
+      "k": 6,
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "liboost__resnet50__ncg": {
+    "id": "liboost__resnet50__ncg",
+    "method": "liboost",
+    "display": "LI-Boost",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ncg",
+    "module": ".gradient.liboost",
+    "class_name": "LIBoost",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "N": 30,
+      "k": 6,
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "lambda": 0.6,
+      "tau": 2.4,
+      "gamma": null
+    },
+    "adaptation": "NCG negative-class term; native method loss retained; specialized losses are adaptations; no MDCS",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "liboost__densenet121__base": {
+    "id": "liboost__densenet121__base",
+    "method": "liboost",
+    "display": "LI-Boost",
+    "category": "gradient",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "base",
+    "module": ".gradient.liboost",
+    "class_name": "LIBoost",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "N": 30,
+      "k": 6,
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "liboost__vit_base_patch16_224__base": {
+    "id": "liboost__vit_base_patch16_224__base",
+    "method": "liboost",
+    "display": "LI-Boost",
+    "category": "gradient",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "base",
+    "module": ".gradient.liboost",
+    "class_name": "LIBoost",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "N": 30,
+      "k": 6,
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "liboost__pit_b_224__base": {
+    "id": "liboost__pit_b_224__base",
+    "method": "liboost",
+    "display": "LI-Boost",
+    "category": "gradient",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "base",
+    "module": ".gradient.liboost",
+    "class_name": "LIBoost",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "N": 30,
+      "k": 6,
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "ssm__resnet50__base": {
+    "id": "ssm__resnet50__base",
+    "method": "ssm",
+    "display": "SSM",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.ssm",
+    "class_name": "SSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_spectrum": 20,
+      "rho": 0.5,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "ssm__densenet121__base": {
+    "id": "ssm__densenet121__base",
+    "method": "ssm",
+    "display": "SSM",
+    "category": "transformation",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.ssm",
+    "class_name": "SSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_spectrum": 20,
+      "rho": 0.5,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "ssm__vit_base_patch16_224__base": {
+    "id": "ssm__vit_base_patch16_224__base",
+    "method": "ssm",
+    "display": "SSM",
+    "category": "transformation",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.ssm",
+    "class_name": "SSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_spectrum": 20,
+      "rho": 0.5,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "ssm__pit_b_224__base": {
+    "id": "ssm__pit_b_224__base",
+    "method": "ssm",
+    "display": "SSM",
+    "category": "transformation",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.ssm",
+    "class_name": "SSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_spectrum": 20,
+      "rho": 0.5,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "aitl__resnet50__base": {
+    "id": "aitl__resnet50__base",
+    "method": "aitl",
+    "display": "AITL",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.aitl",
+    "class_name": "AITL",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "aitl__resnet50__ncg": {
+    "id": "aitl__resnet50__ncg",
+    "method": "aitl",
+    "display": "AITL",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ncg",
+    "module": ".input_transformation.aitl",
+    "class_name": "AITL",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "lambda": 0.6,
+      "tau": 2.4,
+      "gamma": null
+    },
+    "adaptation": "NCG negative-class term; native method loss retained; specialized losses are adaptations; no MDCS",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "aitl__densenet121__base": {
+    "id": "aitl__densenet121__base",
+    "method": "aitl",
+    "display": "AITL",
+    "category": "transformation",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.aitl",
+    "class_name": "AITL",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "aitl__vit_base_patch16_224__base": {
+    "id": "aitl__vit_base_patch16_224__base",
+    "method": "aitl",
+    "display": "AITL",
+    "category": "transformation",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.aitl",
+    "class_name": "AITL",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "aitl__pit_b_224__base": {
+    "id": "aitl__pit_b_224__base",
+    "method": "aitl",
+    "display": "AITL",
+    "category": "transformation",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.aitl",
+    "class_name": "AITL",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "pam__resnet50__base": {
+    "id": "pam__resnet50__base",
+    "method": "pam",
+    "display": "PAM",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.pam",
+    "class_name": "PAM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_aug_path": 8,
+      "num_scale": 4,
+      "train_epoch": 15,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "pam__densenet121__base": {
+    "id": "pam__densenet121__base",
+    "method": "pam",
+    "display": "PAM",
+    "category": "transformation",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.pam",
+    "class_name": "PAM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_aug_path": 8,
+      "num_scale": 4,
+      "train_epoch": 15,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "pam__vit_base_patch16_224__base": {
+    "id": "pam__vit_base_patch16_224__base",
+    "method": "pam",
+    "display": "PAM",
+    "category": "transformation",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.pam",
+    "class_name": "PAM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_aug_path": 8,
+      "num_scale": 4,
+      "train_epoch": 15,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "pam__pit_b_224__base": {
+    "id": "pam__pit_b_224__base",
+    "method": "pam",
+    "display": "PAM",
+    "category": "transformation",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.pam",
+    "class_name": "PAM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_aug_path": 8,
+      "num_scale": 4,
+      "train_epoch": 15,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "stm__resnet50__base": {
+    "id": "stm__resnet50__base",
+    "method": "stm",
+    "display": "STM",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.stm",
+    "class_name": "STM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_style": 20,
+      "gamma": 0.5,
+      "beta": 2.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "stm__densenet121__base": {
+    "id": "stm__densenet121__base",
+    "method": "stm",
+    "display": "STM",
+    "category": "transformation",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.stm",
+    "class_name": "STM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_style": 20,
+      "gamma": 0.5,
+      "beta": 2.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "stm__vit_base_patch16_224__base": {
+    "id": "stm__vit_base_patch16_224__base",
+    "method": "stm",
+    "display": "STM",
+    "category": "transformation",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.stm",
+    "class_name": "STM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_style": 20,
+      "gamma": 0.5,
+      "beta": 2.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "stm__pit_b_224__base": {
+    "id": "stm__pit_b_224__base",
+    "method": "stm",
+    "display": "STM",
+    "category": "transformation",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.stm",
+    "class_name": "STM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_style": 20,
+      "gamma": 0.5,
+      "beta": 2.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "decowa__resnet50__base": {
+    "id": "decowa__resnet50__base",
+    "method": "decowa",
+    "display": "DeCowA",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.decowa",
+    "class_name": "DeCowA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mesh_width": 3,
+      "mesh_height": 3,
+      "rho": 0.01,
+      "num_warping": 20,
+      "noise_scale": 2,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "decowa__densenet121__base": {
+    "id": "decowa__densenet121__base",
+    "method": "decowa",
+    "display": "DeCowA",
+    "category": "transformation",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.decowa",
+    "class_name": "DeCowA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mesh_width": 3,
+      "mesh_height": 3,
+      "rho": 0.01,
+      "num_warping": 20,
+      "noise_scale": 2,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "decowa__vit_base_patch16_224__base": {
+    "id": "decowa__vit_base_patch16_224__base",
+    "method": "decowa",
+    "display": "DeCowA",
+    "category": "transformation",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.decowa",
+    "class_name": "DeCowA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mesh_width": 3,
+      "mesh_height": 3,
+      "rho": 0.01,
+      "num_warping": 20,
+      "noise_scale": 2,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "decowa__pit_b_224__base": {
+    "id": "decowa__pit_b_224__base",
+    "method": "decowa",
+    "display": "DeCowA",
+    "category": "transformation",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.decowa",
+    "class_name": "DeCowA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mesh_width": 3,
+      "mesh_height": 3,
+      "rho": 0.01,
+      "num_warping": 20,
+      "noise_scale": 2,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "l2t__resnet50__base": {
+    "id": "l2t__resnet50__base",
+    "method": "l2t",
+    "display": "L2T",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.l2t",
+    "class_name": "L2T",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_scale": 3,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "l2t__densenet121__base": {
+    "id": "l2t__densenet121__base",
+    "method": "l2t",
+    "display": "L2T",
+    "category": "transformation",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.l2t",
+    "class_name": "L2T",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_scale": 3,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "l2t__vit_base_patch16_224__base": {
+    "id": "l2t__vit_base_patch16_224__base",
+    "method": "l2t",
+    "display": "L2T",
+    "category": "transformation",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.l2t",
+    "class_name": "L2T",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_scale": 3,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "l2t__pit_b_224__base": {
+    "id": "l2t__pit_b_224__base",
+    "method": "l2t",
+    "display": "L2T",
+    "category": "transformation",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.l2t",
+    "class_name": "L2T",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_scale": 3,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "mfi__resnet50__base": {
+    "id": "mfi__resnet50__base",
+    "method": "mfi",
+    "display": "MFI",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.mfi",
+    "class_name": "MFI",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mask_radius": 100,
+      "gaussian_sigma": 32,
+      "mfi_type": "smfi",
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "mfi__resnet50__ncg": {
+    "id": "mfi__resnet50__ncg",
+    "method": "mfi",
+    "display": "MFI",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ncg",
+    "module": ".input_transformation.mfi",
+    "class_name": "MFI",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mask_radius": 100,
+      "gaussian_sigma": 32,
+      "mfi_type": "smfi",
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "lambda": 0.6,
+      "tau": 2.4,
+      "gamma": null
+    },
+    "adaptation": "NCG negative-class term; native method loss retained; specialized losses are adaptations; no MDCS",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "mfi__densenet121__base": {
+    "id": "mfi__densenet121__base",
+    "method": "mfi",
+    "display": "MFI",
+    "category": "transformation",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.mfi",
+    "class_name": "MFI",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mask_radius": 100,
+      "gaussian_sigma": 32,
+      "mfi_type": "smfi",
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "mfi__vit_base_patch16_224__base": {
+    "id": "mfi__vit_base_patch16_224__base",
+    "method": "mfi",
+    "display": "MFI",
+    "category": "transformation",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.mfi",
+    "class_name": "MFI",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mask_radius": 100,
+      "gaussian_sigma": 32,
+      "mfi_type": "smfi",
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "mfi__pit_b_224__base": {
+    "id": "mfi__pit_b_224__base",
+    "method": "mfi",
+    "display": "MFI",
+    "category": "transformation",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.mfi",
+    "class_name": "MFI",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mask_radius": 100,
+      "gaussian_sigma": 32,
+      "mfi_type": "smfi",
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "sid__resnet50__base": {
+    "id": "sid__resnet50__base",
+    "method": "sid",
+    "display": "SID",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.sid",
+    "class_name": "SID",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "sid__resnet50__ncg": {
+    "id": "sid__resnet50__ncg",
+    "method": "sid",
+    "display": "SID",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ncg",
+    "module": ".input_transformation.sid",
+    "class_name": "SID",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "lambda": 0.6,
+      "tau": 2.4,
+      "gamma": null
+    },
+    "adaptation": "NCG negative-class term; native method loss retained; specialized losses are adaptations; no MDCS",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "sid__densenet121__base": {
+    "id": "sid__densenet121__base",
+    "method": "sid",
+    "display": "SID",
+    "category": "transformation",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.sid",
+    "class_name": "SID",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "sid__vit_base_patch16_224__base": {
+    "id": "sid__vit_base_patch16_224__base",
+    "method": "sid",
+    "display": "SID",
+    "category": "transformation",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.sid",
+    "class_name": "SID",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "sid__pit_b_224__base": {
+    "id": "sid__pit_b_224__base",
+    "method": "sid",
+    "display": "SID",
+    "category": "transformation",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "base",
+    "module": ".input_transformation.sid",
+    "class_name": "SID",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "ens__official_ensemble__base": {
+    "id": "ens__official_ensemble__base",
+    "method": "ens",
+    "display": "Ens",
+    "category": "ensemble",
+    "source": "official_ensemble",
+    "source_models": [
+      "resnet50",
+      "vgg16",
+      "mobilenet_v2",
+      "inception_v3"
+    ],
+    "arm": "base",
+    "module": ".ensemble.ens",
+    "class_name": "ENS",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50",
+      "vgg16",
+      "inception_v3"
+    ]
+  },
+  "mba__official_ensemble__base": {
+    "id": "mba__official_ensemble__base",
+    "method": "mba",
+    "display": "MBA",
+    "category": "ensemble",
+    "source": "official_ensemble",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "base",
+    "module": ".ensemble.mba",
+    "class_name": "MBA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": true,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": []
+  },
+  "adaea__official_ensemble__base": {
+    "id": "adaea__official_ensemble__base",
+    "method": "adaea",
+    "display": "AdaEA",
+    "category": "ensemble",
+    "source": "official_ensemble",
+    "source_models": [
+      "resnet50",
+      "vgg16",
+      "mobilenet_v2",
+      "inception_v3"
+    ],
+    "arm": "base",
+    "module": ".ensemble.adaea",
+    "class_name": "AdaEA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": true,
+      "beta": 10,
+      "threshold": -0.3,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": null,
+    "adaptation": "pinned upstream baseline",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50",
+      "vgg16",
+      "inception_v3"
+    ]
+  },
+  "mifgsm__resnet50__ours": {
+    "id": "mifgsm__resnet50__ours",
+    "method": "mifgsm",
+    "display": "MI-FGSM",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ours",
+    "module": ".gradient.mifgsm",
+    "class_name": "MIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "mifgsm__densenet121__ours": {
+    "id": "mifgsm__densenet121__ours",
+    "method": "mifgsm",
+    "display": "MI-FGSM",
+    "category": "gradient",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "ours",
+    "module": ".gradient.mifgsm",
+    "class_name": "MIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "mifgsm__vit_base_patch16_224__ours": {
+    "id": "mifgsm__vit_base_patch16_224__ours",
+    "method": "mifgsm",
+    "display": "MI-FGSM",
+    "category": "gradient",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "ours",
+    "module": ".gradient.mifgsm",
+    "class_name": "MIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "mifgsm__pit_b_224__ours": {
+    "id": "mifgsm__pit_b_224__ours",
+    "method": "mifgsm",
+    "display": "MI-FGSM",
+    "category": "gradient",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "ours",
+    "module": ".gradient.mifgsm",
+    "class_name": "MIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "nifgsm__resnet50__ours": {
+    "id": "nifgsm__resnet50__ours",
+    "method": "nifgsm",
+    "display": "NI-FGSM",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ours",
+    "module": ".gradient.nifgsm",
+    "class_name": "NIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "nifgsm__densenet121__ours": {
+    "id": "nifgsm__densenet121__ours",
+    "method": "nifgsm",
+    "display": "NI-FGSM",
+    "category": "gradient",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "ours",
+    "module": ".gradient.nifgsm",
+    "class_name": "NIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "nifgsm__vit_base_patch16_224__ours": {
+    "id": "nifgsm__vit_base_patch16_224__ours",
+    "method": "nifgsm",
+    "display": "NI-FGSM",
+    "category": "gradient",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "ours",
+    "module": ".gradient.nifgsm",
+    "class_name": "NIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "nifgsm__pit_b_224__ours": {
+    "id": "nifgsm__pit_b_224__ours",
+    "method": "nifgsm",
+    "display": "NI-FGSM",
+    "category": "gradient",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "ours",
+    "module": ".gradient.nifgsm",
+    "class_name": "NIFGSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "gra__resnet50__ours": {
+    "id": "gra__resnet50__ours",
+    "method": "gra",
+    "display": "GRA",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ours",
+    "module": ".gradient.gra",
+    "class_name": "GRA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "gra__densenet121__ours": {
+    "id": "gra__densenet121__ours",
+    "method": "gra",
+    "display": "GRA",
+    "category": "gradient",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "ours",
+    "module": ".gradient.gra",
+    "class_name": "GRA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "gra__vit_base_patch16_224__ours": {
+    "id": "gra__vit_base_patch16_224__ours",
+    "method": "gra",
+    "display": "GRA",
+    "category": "gradient",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "ours",
+    "module": ".gradient.gra",
+    "class_name": "GRA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "gra__pit_b_224__ours": {
+    "id": "gra__pit_b_224__ours",
+    "method": "gra",
+    "display": "GRA",
+    "category": "gradient",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "ours",
+    "module": ".gradient.gra",
+    "class_name": "GRA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "pgn__resnet50__ours": {
+    "id": "pgn__resnet50__ours",
+    "method": "pgn",
+    "display": "PGN",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ours",
+    "module": ".gradient.pgn",
+    "class_name": "PGN",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.0,
+      "gamma": 0.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "pgn__densenet121__ours": {
+    "id": "pgn__densenet121__ours",
+    "method": "pgn",
+    "display": "PGN",
+    "category": "gradient",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "ours",
+    "module": ".gradient.pgn",
+    "class_name": "PGN",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.0,
+      "gamma": 0.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "pgn__vit_base_patch16_224__ours": {
+    "id": "pgn__vit_base_patch16_224__ours",
+    "method": "pgn",
+    "display": "PGN",
+    "category": "gradient",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "ours",
+    "module": ".gradient.pgn",
+    "class_name": "PGN",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.0,
+      "gamma": 0.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "pgn__pit_b_224__ours": {
+    "id": "pgn__pit_b_224__ours",
+    "method": "pgn",
+    "display": "PGN",
+    "category": "gradient",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "ours",
+    "module": ".gradient.pgn",
+    "class_name": "PGN",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "beta": 3.0,
+      "gamma": 0.5,
+      "num_neighbor": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "fgsra__resnet50__ours": {
+    "id": "fgsra__resnet50__ours",
+    "method": "fgsra",
+    "display": "FGSRA",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ours",
+    "module": ".gradient.fgsra",
+    "class_name": "FGSRA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "rho": 0.7,
+      "beta": 2.0,
+      "max_iter": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "fgsra__densenet121__ours": {
+    "id": "fgsra__densenet121__ours",
+    "method": "fgsra",
+    "display": "FGSRA",
+    "category": "gradient",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "ours",
+    "module": ".gradient.fgsra",
+    "class_name": "FGSRA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "rho": 0.7,
+      "beta": 2.0,
+      "max_iter": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "fgsra__vit_base_patch16_224__ours": {
+    "id": "fgsra__vit_base_patch16_224__ours",
+    "method": "fgsra",
+    "display": "FGSRA",
+    "category": "gradient",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "ours",
+    "module": ".gradient.fgsra",
+    "class_name": "FGSRA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "rho": 0.7,
+      "beta": 2.0,
+      "max_iter": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "fgsra__pit_b_224__ours": {
+    "id": "fgsra__pit_b_224__ours",
+    "method": "fgsra",
+    "display": "FGSRA",
+    "category": "gradient",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "ours",
+    "module": ".gradient.fgsra",
+    "class_name": "FGSRA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "rho": 0.7,
+      "beta": 2.0,
+      "max_iter": 20,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "mumodig__resnet50__ours": {
+    "id": "mumodig__resnet50__ours",
+    "method": "mumodig",
+    "display": "MUMODIG",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ours",
+    "module": ".gradient.mumodig",
+    "class_name": "MUMODIG",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "N_trans": 6,
+      "N_base": 1,
+      "N_intepolate": 1,
+      "region_num": 2,
+      "lamb": 0.65,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "mumodig__densenet121__ours": {
+    "id": "mumodig__densenet121__ours",
+    "method": "mumodig",
+    "display": "MUMODIG",
+    "category": "gradient",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "ours",
+    "module": ".gradient.mumodig",
+    "class_name": "MUMODIG",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "N_trans": 6,
+      "N_base": 1,
+      "N_intepolate": 1,
+      "region_num": 2,
+      "lamb": 0.65,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "mumodig__vit_base_patch16_224__ours": {
+    "id": "mumodig__vit_base_patch16_224__ours",
+    "method": "mumodig",
+    "display": "MUMODIG",
+    "category": "gradient",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "ours",
+    "module": ".gradient.mumodig",
+    "class_name": "MUMODIG",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "N_trans": 6,
+      "N_base": 1,
+      "N_intepolate": 1,
+      "region_num": 2,
+      "lamb": 0.65,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "mumodig__pit_b_224__ours": {
+    "id": "mumodig__pit_b_224__ours",
+    "method": "mumodig",
+    "display": "MUMODIG",
+    "category": "gradient",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "ours",
+    "module": ".gradient.mumodig",
+    "class_name": "MUMODIG",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "N_trans": 6,
+      "N_base": 1,
+      "N_intepolate": 1,
+      "region_num": 2,
+      "lamb": 0.65,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "liboost__resnet50__ours": {
+    "id": "liboost__resnet50__ours",
+    "method": "liboost",
+    "display": "LI-Boost",
+    "category": "gradient",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ours",
+    "module": ".gradient.liboost",
+    "class_name": "LIBoost",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "N": 30,
+      "k": 6,
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "liboost__densenet121__ours": {
+    "id": "liboost__densenet121__ours",
+    "method": "liboost",
+    "display": "LI-Boost",
+    "category": "gradient",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "ours",
+    "module": ".gradient.liboost",
+    "class_name": "LIBoost",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "N": 30,
+      "k": 6,
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "liboost__vit_base_patch16_224__ours": {
+    "id": "liboost__vit_base_patch16_224__ours",
+    "method": "liboost",
+    "display": "LI-Boost",
+    "category": "gradient",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "ours",
+    "module": ".gradient.liboost",
+    "class_name": "LIBoost",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "N": 30,
+      "k": 6,
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "liboost__pit_b_224__ours": {
+    "id": "liboost__pit_b_224__ours",
+    "method": "liboost",
+    "display": "LI-Boost",
+    "category": "gradient",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "ours",
+    "module": ".gradient.liboost",
+    "class_name": "LIBoost",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "N": 30,
+      "k": 6,
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "ssm__resnet50__ours": {
+    "id": "ssm__resnet50__ours",
+    "method": "ssm",
+    "display": "SSM",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.ssm",
+    "class_name": "SSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_spectrum": 20,
+      "rho": 0.5,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "ssm__densenet121__ours": {
+    "id": "ssm__densenet121__ours",
+    "method": "ssm",
+    "display": "SSM",
+    "category": "transformation",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.ssm",
+    "class_name": "SSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_spectrum": 20,
+      "rho": 0.5,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "ssm__vit_base_patch16_224__ours": {
+    "id": "ssm__vit_base_patch16_224__ours",
+    "method": "ssm",
+    "display": "SSM",
+    "category": "transformation",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.ssm",
+    "class_name": "SSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_spectrum": 20,
+      "rho": 0.5,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "ssm__pit_b_224__ours": {
+    "id": "ssm__pit_b_224__ours",
+    "method": "ssm",
+    "display": "SSM",
+    "category": "transformation",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.ssm",
+    "class_name": "SSM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_spectrum": 20,
+      "rho": 0.5,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "aitl__resnet50__ours": {
+    "id": "aitl__resnet50__ours",
+    "method": "aitl",
+    "display": "AITL",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.aitl",
+    "class_name": "AITL",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "aitl__densenet121__ours": {
+    "id": "aitl__densenet121__ours",
+    "method": "aitl",
+    "display": "AITL",
+    "category": "transformation",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.aitl",
+    "class_name": "AITL",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "aitl__vit_base_patch16_224__ours": {
+    "id": "aitl__vit_base_patch16_224__ours",
+    "method": "aitl",
+    "display": "AITL",
+    "category": "transformation",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.aitl",
+    "class_name": "AITL",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "aitl__pit_b_224__ours": {
+    "id": "aitl__pit_b_224__ours",
+    "method": "aitl",
+    "display": "AITL",
+    "category": "transformation",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.aitl",
+    "class_name": "AITL",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "pam__resnet50__ours": {
+    "id": "pam__resnet50__ours",
+    "method": "pam",
+    "display": "PAM",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.pam",
+    "class_name": "PAM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_aug_path": 8,
+      "num_scale": 4,
+      "train_epoch": 15,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "pam__densenet121__ours": {
+    "id": "pam__densenet121__ours",
+    "method": "pam",
+    "display": "PAM",
+    "category": "transformation",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.pam",
+    "class_name": "PAM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_aug_path": 8,
+      "num_scale": 4,
+      "train_epoch": 15,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "pam__vit_base_patch16_224__ours": {
+    "id": "pam__vit_base_patch16_224__ours",
+    "method": "pam",
+    "display": "PAM",
+    "category": "transformation",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.pam",
+    "class_name": "PAM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_aug_path": 8,
+      "num_scale": 4,
+      "train_epoch": 15,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "pam__pit_b_224__ours": {
+    "id": "pam__pit_b_224__ours",
+    "method": "pam",
+    "display": "PAM",
+    "category": "transformation",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.pam",
+    "class_name": "PAM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_aug_path": 8,
+      "num_scale": 4,
+      "train_epoch": 15,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "stm__resnet50__ours": {
+    "id": "stm__resnet50__ours",
+    "method": "stm",
+    "display": "STM",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.stm",
+    "class_name": "STM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_style": 20,
+      "gamma": 0.5,
+      "beta": 2.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "stm__densenet121__ours": {
+    "id": "stm__densenet121__ours",
+    "method": "stm",
+    "display": "STM",
+    "category": "transformation",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.stm",
+    "class_name": "STM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_style": 20,
+      "gamma": 0.5,
+      "beta": 2.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "stm__vit_base_patch16_224__ours": {
+    "id": "stm__vit_base_patch16_224__ours",
+    "method": "stm",
+    "display": "STM",
+    "category": "transformation",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.stm",
+    "class_name": "STM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_style": 20,
+      "gamma": 0.5,
+      "beta": 2.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "stm__pit_b_224__ours": {
+    "id": "stm__pit_b_224__ours",
+    "method": "stm",
+    "display": "STM",
+    "category": "transformation",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.stm",
+    "class_name": "STM",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_style": 20,
+      "gamma": 0.5,
+      "beta": 2.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "decowa__resnet50__ours": {
+    "id": "decowa__resnet50__ours",
+    "method": "decowa",
+    "display": "DeCowA",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.decowa",
+    "class_name": "DeCowA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mesh_width": 3,
+      "mesh_height": 3,
+      "rho": 0.01,
+      "num_warping": 20,
+      "noise_scale": 2,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "decowa__densenet121__ours": {
+    "id": "decowa__densenet121__ours",
+    "method": "decowa",
+    "display": "DeCowA",
+    "category": "transformation",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.decowa",
+    "class_name": "DeCowA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mesh_width": 3,
+      "mesh_height": 3,
+      "rho": 0.01,
+      "num_warping": 20,
+      "noise_scale": 2,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "decowa__vit_base_patch16_224__ours": {
+    "id": "decowa__vit_base_patch16_224__ours",
+    "method": "decowa",
+    "display": "DeCowA",
+    "category": "transformation",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.decowa",
+    "class_name": "DeCowA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mesh_width": 3,
+      "mesh_height": 3,
+      "rho": 0.01,
+      "num_warping": 20,
+      "noise_scale": 2,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "decowa__pit_b_224__ours": {
+    "id": "decowa__pit_b_224__ours",
+    "method": "decowa",
+    "display": "DeCowA",
+    "category": "transformation",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.decowa",
+    "class_name": "DeCowA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mesh_width": 3,
+      "mesh_height": 3,
+      "rho": 0.01,
+      "num_warping": 20,
+      "noise_scale": 2,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "l2t__resnet50__ours": {
+    "id": "l2t__resnet50__ours",
+    "method": "l2t",
+    "display": "L2T",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.l2t",
+    "class_name": "L2T",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_scale": 3,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "l2t__densenet121__ours": {
+    "id": "l2t__densenet121__ours",
+    "method": "l2t",
+    "display": "L2T",
+    "category": "transformation",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.l2t",
+    "class_name": "L2T",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_scale": 3,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "l2t__vit_base_patch16_224__ours": {
+    "id": "l2t__vit_base_patch16_224__ours",
+    "method": "l2t",
+    "display": "L2T",
+    "category": "transformation",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.l2t",
+    "class_name": "L2T",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_scale": 3,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "l2t__pit_b_224__ours": {
+    "id": "l2t__pit_b_224__ours",
+    "method": "l2t",
+    "display": "L2T",
+    "category": "transformation",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.l2t",
+    "class_name": "L2T",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "num_scale": 3,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "mfi__resnet50__ours": {
+    "id": "mfi__resnet50__ours",
+    "method": "mfi",
+    "display": "MFI",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.mfi",
+    "class_name": "MFI",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mask_radius": 100,
+      "gaussian_sigma": 32,
+      "mfi_type": "smfi",
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "mfi__densenet121__ours": {
+    "id": "mfi__densenet121__ours",
+    "method": "mfi",
+    "display": "MFI",
+    "category": "transformation",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.mfi",
+    "class_name": "MFI",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mask_radius": 100,
+      "gaussian_sigma": 32,
+      "mfi_type": "smfi",
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "mfi__vit_base_patch16_224__ours": {
+    "id": "mfi__vit_base_patch16_224__ours",
+    "method": "mfi",
+    "display": "MFI",
+    "category": "transformation",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.mfi",
+    "class_name": "MFI",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mask_radius": 100,
+      "gaussian_sigma": 32,
+      "mfi_type": "smfi",
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "mfi__pit_b_224__ours": {
+    "id": "mfi__pit_b_224__ours",
+    "method": "mfi",
+    "display": "MFI",
+    "category": "transformation",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.mfi",
+    "class_name": "MFI",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "mask_radius": 100,
+      "gaussian_sigma": 32,
+      "mfi_type": "smfi",
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "sid__resnet50__ours": {
+    "id": "sid__resnet50__ours",
+    "method": "sid",
+    "display": "SID",
+    "category": "transformation",
+    "source": "resnet50",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.sid",
+    "class_name": "SID",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50"
+    ]
+  },
+  "sid__densenet121__ours": {
+    "id": "sid__densenet121__ours",
+    "method": "sid",
+    "display": "SID",
+    "category": "transformation",
+    "source": "densenet121",
+    "source_models": [
+      "densenet121"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.sid",
+    "class_name": "SID",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "densenet121"
+    ]
+  },
+  "sid__vit_base_patch16_224__ours": {
+    "id": "sid__vit_base_patch16_224__ours",
+    "method": "sid",
+    "display": "SID",
+    "category": "transformation",
+    "source": "vit_base_patch16_224",
+    "source_models": [
+      "vit_base_patch16_224"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.sid",
+    "class_name": "SID",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "vit_base_patch16_224"
+    ]
+  },
+  "sid__pit_b_224__ours": {
+    "id": "sid__pit_b_224__ours",
+    "method": "sid",
+    "display": "SID",
+    "category": "transformation",
+    "source": "pit_b_224",
+    "source_models": [
+      "pit_b_224"
+    ],
+    "arm": "ours",
+    "module": ".input_transformation.sid",
+    "class_name": "SID",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "pit_b_224"
+    ]
+  },
+  "ens__official_ensemble__ours": {
+    "id": "ens__official_ensemble__ours",
+    "method": "ens",
+    "display": "Ens",
+    "category": "ensemble",
+    "source": "official_ensemble",
+    "source_models": [
+      "resnet50",
+      "vgg16",
+      "mobilenet_v2",
+      "inception_v3"
+    ],
+    "arm": "ours",
+    "module": ".ensemble.ens",
+    "class_name": "ENS",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": false,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50",
+      "vgg16",
+      "inception_v3"
+    ]
+  },
+  "mba__official_ensemble__ours": {
+    "id": "mba__official_ensemble__ours",
+    "method": "mba",
+    "display": "MBA",
+    "category": "ensemble",
+    "source": "official_ensemble",
+    "source_models": [
+      "resnet50"
+    ],
+    "arm": "ours",
+    "module": ".ensemble.mba",
+    "class_name": "MBA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": true,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": []
+  },
+  "adaea__official_ensemble__ours": {
+    "id": "adaea__official_ensemble__ours",
+    "method": "adaea",
+    "display": "AdaEA",
+    "category": "ensemble",
+    "source": "official_ensemble",
+    "source_models": [
+      "resnet50",
+      "vgg16",
+      "mobilenet_v2",
+      "inception_v3"
+    ],
+    "arm": "ours",
+    "module": ".ensemble.adaea",
+    "class_name": "AdaEA",
+    "parameters": {
+      "epsilon": 0.06274509803921569,
+      "alpha": 0.006274509803921569,
+      "epoch": 10,
+      "decay": 1.0,
+      "targeted": false,
+      "random_start": true,
+      "beta": 10,
+      "threshold": -0.3,
+      "norm": "linfty",
+      "loss": "crossentropy"
+    },
+    "targeted": false,
+    "mdcs": false,
+    "guidance": {
+      "K": 10,
+      "margin": 0.6,
+      "gamma": 2.6,
+      "loss_weight": 1.0,
+      "candidate_reduction": "sum"
+    },
+    "adaptation": "native objective minus fixed API classifier-feature cosine hinge sum m0.6; member-wise hinge mean for ensembles",
+    "defense": false,
+    "auxiliary_source_models": [],
+    "exact_normal_source_targets": [
+      "resnet50",
+      "vgg16",
+      "inception_v3"
+    ]
+  }
+}
