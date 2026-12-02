@@ -1,7 +1,0 @@
-{
-  "K": 10,
-  "margin": 0.6,
-  "gamma": 2.6,
-  "loss_weight": 1.0,
-  "candidate_reduction": "sum"
-}
